@@ -3,8 +3,8 @@
 Aplicación web estática desarrollada con **HTML5**, **CSS3** y **JavaScript (Vanilla JS)** como práctica de entorno cliente (NF1 - Actividad 3).
 
 🔗 **Demo en vivo:** [https://gestion-padel-py7b.vercel.app/](https://gestion-padel-py7b.vercel.app/)
-
-![Vista previa de Campeonato Interno de Pádel](media/preview.png)
+gi
+![Vista previa de Campeonato Interno de Pádel](media/preview.jpg)
 
 ## Características
 - Registro inicial de nombre y apellidos mediante `prompt`, conversión a mayúsculas y persistencia en `sessionStorage`.
