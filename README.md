@@ -3,7 +3,7 @@
 Aplicación web estática desarrollada con **HTML5**, **CSS3** y **JavaScript (Vanilla JS)** como práctica de entorno cliente (NF1 - Actividad 3).
 
 🔗 **Demo en vivo:** [https://gestion-padel-py7b.vercel.app/](https://gestion-padel-py7b.vercel.app/)
-gi
+
 ![Vista previa de Campeonato Interno de Pádel](media/preview.jpg)
 
 ## Características
